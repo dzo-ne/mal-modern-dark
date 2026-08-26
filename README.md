@@ -2,6 +2,8 @@
 
 A sleek, premium, performance-optimized dark theme overhaul for MyAnimeList. This theme focuses on modern typography, clean borderless headers, custom animated interactions, and dynamic thumbnail zoom scaling.
 
+## Preview
+
 <img width="1095" height="518" alt="image" src="https://github.com/user-attachments/assets/c31e1fde-cceb-4d58-8529-fd941b676428" />
 
 ## Installation
